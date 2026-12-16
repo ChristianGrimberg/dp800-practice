@@ -16,7 +16,7 @@ permissions:
 
 jobs:
   validar:
-    name: Validar
+    name: '📐 Validar estructura / Validar'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
